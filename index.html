@@ -1,0 +1,1440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>IoT-Exponenta</title>
+  <meta property="og:title" content="IoT-Exponenta" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8" />
+  <meta property="twitter:card" content="summary_large_image" />
+
+  <style data-tag="reset-style-sheet">
+    html {
+      line-height: 1.15;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      border-width: 0;
+      border-style: solid;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    p,
+    li,
+    ul,
+    pre,
+    div,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    figure,
+    blockquote,
+    figcaption {
+      margin: 0;
+      padding: 0;
+    }
+
+    button {
+      background-color: transparent;
+    }
+
+    button,
+    input,
+    optgroup,
+    select,
+    textarea {
+      font-family: inherit;
+      font-size: 100%;
+      line-height: 1.15;
+      margin: 0;
+    }
+
+    button,
+    select {
+      text-transform: none;
+    }
+
+    button,
+    [type="button"],
+    [type="reset"],
+    [type="submit"] {
+      -webkit-appearance: button;
+      appearance: button;
+      color: inherit;
+    }
+
+    button::-moz-focus-inner,
+    [type="button"]::-moz-focus-inner,
+    [type="reset"]::-moz-focus-inner,
+    [type="submit"]::-moz-focus-inner {
+      border-style: none;
+      padding: 0;
+    }
+
+    button:-moz-focus,
+    [type="button"]:-moz-focus,
+    [type="reset"]:-moz-focus,
+    [type="submit"]:-moz-focus {
+      outline: 1px dotted ButtonText;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: inherit;
+    }
+
+    pre {
+      white-space: normal;
+    }
+
+    input {
+      padding: 2px 4px;
+    }
+
+    img {
+      display: block;
+    }
+
+    details {
+      display: block;
+      margin: 0;
+      padding: 0;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    [data-thq="accordion"] [data-thq="accordion-content"] {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-in-out;
+      padding: 0;
+    }
+
+    [data-thq="accordion"] details[data-thq="accordion-trigger"][open]+[data-thq="accordion-content"] {
+      max-height: 1000vh;
+    }
+
+    details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {
+      transform: rotate(180deg);
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+  </style>
+  <style data-tag="default-style-sheet">
+    html {
+      font-family: Lora;
+      font-size: 1rem;
+    }
+
+    body {
+      font-weight: 400;
+      font-style: normal;
+      text-decoration: undefined;
+      text-transform: undefined;
+      letter-spacing: 0.01em;
+      line-height: 1.6;
+      color: var(--color-on-surface);
+      background: var(--color-surface);
+
+      fill: var(--color-on-surface);
+    }
+  </style>
+  <link rel="stylesheet" href="https://unpkg.com/animate.css@4.1.1/animate.css" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+    data-tag="font" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+    data-tag="font" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+    data-tag="font" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+    data-tag="font" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+    data-tag="font" />
+  <link rel="stylesheet" href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css" />
+</head>
+
+<body>
+  <link rel="stylesheet" href="./style.css" />
+  <div>
+    <link href="./index.css" rel="stylesheet" />
+
+    <div class="home-container1">
+      <navigation-wrapper class="navigation-wrapper">
+        <!--Navigation component-->
+        <div class="navigation-container1">
+          <div class="navigation-container2">
+            <div class="navigation-container3">
+              <style>
+                @media (prefers-reduced-motion: reduce) {
+
+                  .navigation-root,
+                  .navigation-link,
+                  .navigation-overlay-link,
+                  .navigation-mobile-overlay.is-active {
+                    transition: none;
+                    animation: none;
+                  }
+                }
+              </style>
+            </div>
+          </div>
+          <nav class="navigation-root">
+            <div class="navigation-container">
+              <a href="index.html">
+                <div aria-label="IoT-Exponenta Home" class="navigation-brand">
+                  <img src="images/expLogoName.png" alt="IoT-Exponenta Logo" class="navigation-logo-img" />
+                  <span class="navigation-logo-text section-title">IoT-Exponenta</span>
+                </div>
+              </a>
+              <div class="navigation-desktop-menu">
+                <ul class="navigation-links">
+                  <li class="navigation-item">
+                    <a href="#services">
+                      <div class="navigation-link"><span>Услуги</span></div>
+                    </a>
+                  </li>
+                  <li class="navigation-item">
+                    <a href="#catalog">
+                      <div class="navigation-link"><span>Каталог</span></div>
+                    </a>
+                  </li>
+                  <li class="navigation-item">
+                    <a href="#cases">
+                      <div class="navigation-link">
+                        <span>Кейсы</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation-item">
+                    <a href="#footer">
+                      <div class="navigation-link"><span>О нас</span></div>
+                    </a>
+                  </li>
+                </ul>
+                <div class="navigation-actions">
+                  <a href="#quote">
+                    <div class="btn-md btn btn-primary">
+                      <span>Получить расчет</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <button id="navToggle" aria-label="Open Menu" aria-expanded="false" class="navigation-mobile-toggle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                  <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+              </button>
+            </div>
+          </nav>
+          <div id="mobileOverlay" class="navigation-mobile-overlay">
+            <div class="navigation-overlay-header">
+              <a href="index.html">
+                <div aria-label="IoT-Exponenta Home" class="navigation-brand">
+                  <span class="navigation-logo-text section-title">
+                    IoT-Exponenta
+                  </span>
+                </div>
+              </a>
+              <button id="navClose" aria-label="Close Menu" class="navigation-mobile-close">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                  <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="2"
+                    d="m15 18l-.722-3.25M2 8a10.645 10.645 0 0 0 20 0m-2 7l-1.726-2.05M4 15l1.726-2.05M9 18l.722-3.25">
+                  </path>
+                </svg>
+              </button>
+            </div>
+            <div class="navigation-overlay-content">
+              <ul class="navigation-overlay-links">
+                <li class="navigation-overlay-item">
+                  <a href="#services">
+                    <div class="navigation-overlay-link">
+                      <span>Услуги</span>
+                    </div>
+                  </a>
+                </li>
+                <li class="navigation-overlay-item">
+                  <a href="#catalog">
+                    <div class="navigation-overlay-link">
+                      <span>Каталог</span>
+                    </div>
+                  </a>
+                </li>
+                <li class="navigation-overlay-item">
+                  <a href="#cases">
+                    <div class="navigation-overlay-link">
+                      <span>Кейсы</span>
+                    </div>
+                  </a>
+                </li>
+                <li class="navigation-overlay-item">
+                  <a href="#footer">
+                    <div class="navigation-overlay-link">
+                      <span>О нас</span>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+              <div class="navigation-overlay-actions">
+                <a href="#quote">
+                  <div class="btn btn-primary btn-lg">
+                    <span>Получить расчет</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="navigation-container4">
+            <div class="navigation-container5">
+              <style>
+                @keyframes slideIn {
+                  from {
+                    transform: translateY(-100%);
+                    opacity: 0;
+                  }
+
+                  to {
+                    transform: translateY(0);
+                    opacity: 1;
+                  }
+                }
+              </style>
+            </div>
+          </div>
+          <div class="navigation-container6">
+            <div class="navigation-container7">
+              <script defer="" data-name="navigation-logic">
+                document.addEventListener('DOMContentLoaded', function () {
+                  (function () {
+                    const navToggle = document.getElementById("navToggle")
+                    const navClose = document.getElementById("navClose")
+                    const mobileOverlay = document.getElementById("mobileOverlay")
+                    const overlayLinks = document.querySelectorAll(".navigation-overlay-link")
+
+                    const openMenu = () => {
+                      mobileOverlay.classList.add("is-active")
+                      document.body.style.overflow = "hidden"
+                      navToggle.setAttribute("aria-expanded", "true")
+                    }
+
+                    const closeMenu = () => {
+                      mobileOverlay.classList.remove("is-active")
+                      document.body.style.overflow = ""
+                      navToggle.setAttribute("aria-expanded", "false")
+                    }
+
+                    navToggle.addEventListener("click", openMenu)
+                    navClose.addEventListener("click", closeMenu)
+
+                    overlayLinks.forEach((link) => {
+                      link.addEventListener("click", closeMenu)
+                    })
+
+                    window.addEventListener("keydown", (e) => {
+                      if (e.key === "Escape" && mobileOverlay.classList.contains("is-active")) {
+                        closeMenu()
+                      }
+                    })
+
+                    let lastScroll = 0
+                    window.addEventListener("scroll", () => {
+                      const currentScroll = window.pageYOffset
+                      const nav = document.querySelector(".navigation-root")
+
+                      if (currentScroll <= 0) {
+                        nav.style.transform = "translateY(0)"
+                        return
+                      }
+
+                      if (currentScroll > lastScroll && currentScroll > 100) {
+                        nav.style.transform = "translateY(-100%)"
+                      } else {
+                        nav.style.transform = "translateY(0)"
+                      }
+
+                      lastScroll = currentScroll
+                    })
+                  })()
+                });
+              </script>
+            </div>
+          </div>
+        </div>
+      </navigation-wrapper>
+      <div class="home-container2">
+        <div class="home-container3">
+          <style>
+            dialog {
+              border: none;
+              border-radius: var(--border-radius-xl);
+              padding: 0;
+              background: var(--color-surface-elevated);
+              max-width: 500px;
+              width: 90%;
+              box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            }
+
+            dialog::backdrop {
+              background: rgba(0, 0, 0, 0.8);
+              backdrop-filter: blur(4px);
+            }
+          </style>
+        </div>
+      </div>
+      <section class="hero-lead-capture">
+        <div class="hero-wrapper">
+          <div class="hero-content">
+            <div class="hero-text-col">
+              <h1 class="home-thq-hero-title-elm home-hero-title hero-title">
+                Интеллектуальные решения для энергосбережения и учета энергии
+              </h1>
+              <p class="hero-subtitle">
+                Переосмысление управления коммунальными услугами в Казахстане
+                с помощью Интернета вещей. Профессиональный учет воды, тепла и
+                газа для современных предприятий.
+              </p>
+              <div class="hero-cta-group">
+                <a href="#quote">
+                  <div class="btn btn-primary btn-lg">
+                    <span>Получите ценовое предложение</span>
+                  </div>
+                </a>
+                <a href="#catalog">
+                  <div class="btn btn-lg btn-outline">
+                    <span>Просмотр каталога</span>
+                  </div>
+                </a>
+              </div>
+              <ul class="hero-bullets">
+                <li class="hero-bullet-item">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="var(--color-accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Сертифицированное оборудование</span>
+                </li>
+                <li class="hero-bullet-item">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="var(--color-accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Надежность в сфере B2B</span>
+                </li>
+                <li class="hero-bullet-item">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="var(--color-accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Поддержка полного жизненного цикла</span>
+                </li>
+              </ul>
+            </div>
+            <div class="hero-visual-col">
+              <div class="hero-image-container">
+                <img
+                  src="https://images.pexels.com/photos/35107502/pexels-photo-35107502.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1500"
+                  alt="Smart Metering System" class="hero-main-image" />
+                <div class="hero-floating-badge">
+                  <span class="badge-value">30%</span>
+                  <span class="badge-label">Средняя экономия</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="services" class="core-services">
+        <div class="section-container">
+          <div class="services-header">
+            <h2 class="section-title">Наши профессиональные услуги</h2>
+            <p class="section-content">
+              Комплексные решения от первоначального аудита до текущего
+              технического обслуживания.
+            </p>
+          </div>
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon-box">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Zm-6.8-2.8l2-2m-5-1l2-2m-5-1l2-2m7 11l2-2">
+                  </path>
+                </svg>
+              </div>
+              <h3 class="service-name">Дизайн</h3>
+              <p class="service-desc">
+                Индивидуальные инженерные проекты для узлов учета и
+                диспетчерских систем.
+              </p>
+              <a href="#contact">
+                <div class="btn btn-link btn-sm"><span>Подробнее</span></div>
+              </a>
+            </div>
+            <div class="service-card">
+              <div class="service-icon-box">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 10h3V7L6.5 3.5a6 6 0 0 1 8 8l6 6a2 2 0 0 1-3 3l-6-6a6 6 0 0 1-8-8z"></path>
+                </svg>
+              </div>
+              <h3 class="service-name">Установка</h3>
+              <p class="service-desc">
+                Установка счетчиков воды, тепла и газа "под ключ"
+                сертифицированными специалистами.
+              </p>
+              <a href="#contact">
+                <div class="btn btn-link btn-sm"><span>Подробнее</span></div>
+              </a>
+            </div>
+            <div class="service-card">
+              <div class="service-icon-box">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+                  <path d="M8 21h8m-4-4v4"></path>
+                </svg>
+              </div>
+              <h3 class="service-name">Диспетчеризация</h3>
+              <p class="service-desc">
+                Удаленный сбор данных и круглосуточный мониторинг потребления
+                коммунальных услуг.
+              </p>
+              <a href="#contact">
+                <div class="btn btn-link btn-sm"><span>Подробнее</span></div>
+              </a>
+            </div>
+            <div class="service-card">
+              <div class="service-icon-box">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M16 12v4m0-10a2 2 0 0 1 1.414.586l4 4A2 2 0 0 1 22 12v7a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 .586-1.414l4-4A2 2 0 0 1 8 6zm0 0V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2m-6 8h20M8 12v4">
+                  </path>
+                </svg>
+              </div>
+              <h3 class="service-name">Продажи и Сервис</h3>
+              <p class="service-desc">
+                Поставка высокоточного оборудования и послегарантийное
+                обслуживание.
+              </p>
+              <a href="#contact">
+                <div class="btn btn-link btn-sm"><span>Подробнее</span></div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="catalog" class="products-catalog">
+        <div class="section-container">
+          <div class="catalog-header" style="justify-content: center; text-align: center;">
+            <h2 class="section-title">Каталог оборудования</h2>
+          </div>
+          <div id="water" class="tab-content active">
+            <div class="carousel-container">
+              <div class="carousel-track">
+                <!-- ORIGINAL ITEMS -->
+                <!-- Product 1: KAZMETER 15H-LRW -->
+                <div class="product-card">
+                  <img
+                    src="images/Водомеры(Счетчики воды)/KAZMETER 15Н-LRW. Счетчик воды со встроенным (страиваемым) радиомодулем.png"
+                    alt="KAZMETER 15H-LRW" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER 15H-LRW</h4>
+                    <p class="product-specs">Счетчик с радиомодулем</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- Product 2: KAZMETER KM-CW100 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW100. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW100" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW100</h4>
+                    <p class="product-specs">Промышленный турбинный</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- Product 3: KAZMETER KM-CW15 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW15. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW15" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW15</h4>
+                    <p class="product-specs">Универсальный квартирный</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- Product 4: PULSAR IoT-CW15 -->
+                <div class="product-card">
+                  <img
+                    src="images/Водомеры(Счетчики воды)/PULSAR IoT-CW15. Счетчик воды со встроенным (страиваемым) радиомодулем.png"
+                    alt="PULSAR IoT-CW15" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">PULSAR IoT-CW15</h4>
+                    <p class="product-specs">Умный счетчик | LoRaWAN</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- Product 5: KAZMETER 15C -->
+                <div class="product-card">
+                  <img
+                    src="images/Водомеры(Счетчики воды)/KAZMETER 15C-LRW. Счетчик воды со встроенным (страиваемым) радиомодулем.png"
+                    alt="KAZMETER 15C" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER 15C</h4>
+                    <p class="product-specs">Счетчик воды турбинный</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- Product 6: KAZMETER KM-UW15 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-UW15. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-UW15" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-UW15</h4>
+                    <p class="product-specs">Ультразвуковой счетчик</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: KAZMETER KM-CW150 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW150. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW150" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW150</h4>
+                    <p class="product-specs">Промышленный фланцевый</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: KAZMETER KM-CW25 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW25. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW25" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW25</h4>
+                    <p class="product-specs">Счетчик воды DN25</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: KAZMETER KM-CW32 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW32. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW32" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW32</h4>
+                    <p class="product-specs">Счетчик воды DN32</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: KAZMETER KM-CW40 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW40. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW40" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW40</h4>
+                    <p class="product-specs">Счетчик воды DN40</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: KAZMETER KM-CW50 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW50. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW50" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW50</h4>
+                    <p class="product-specs">Промышленный DN50</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: KAZMETER KM-CW65 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW65. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW65" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW65</h4>
+                    <p class="product-specs">Промышленный DN65</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: KAZMETER KM-CW80 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW80. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW80" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW80</h4>
+                    <p class="product-specs">Промышленный DN80</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: PULSAR IoT-UW15 -->
+                <div class="product-card">
+                  <img
+                    src="images/Водомеры(Счетчики воды)/PULSAR IoT-UW15. Счетчик воды со встроенным (страиваемым) радиомодулем.png"
+                    alt="PULSAR IoT-UW15" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">PULSAR IoT-UW15</h4>
+                    <p class="product-specs">Ультразвуковой | LoRaWAN</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: MUR 1001.5 SmartOn -->
+                <div class="product-card">
+                  <img
+                    src="images/Водомеры(Счетчики воды)/МУР 1001.5 SmartOn ЕЕ1Счетчик электрической энергии однофазный многотарифный.png"
+                    alt="MUR 1001.5" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">МУР 1001.5 SmartOn</h4>
+                    <p class="product-specs">Электросчетчик с модемом</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: BBT Flow Meter -->
+                <div class="product-card">
+                  <img
+                    src="images/Водомеры(Счетчики воды)/Расходомер ВВТ, с импульсным выходом, класс защиты IP68. Класс тосности С. Размеры с Ду40 по Ду200мм..png"
+                    alt="BBT Flow Meter" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">Расходомер ВВТ</h4>
+                    <p class="product-specs">С импульсным выходом</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+
+                <!-- DUPLICATE ITEMS FOR INFINITE SCROLL -->
+                <!-- Product 1: KAZMETER 15H-LRW -->
+                <div class="product-card">
+                  <img
+                    src="images/Водомеры(Счетчики воды)/KAZMETER 15Н-LRW. Счетчик воды со встроенным (страиваемым) радиомодулем.png"
+                    alt="KAZMETER 15H-LRW" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER 15H-LRW</h4>
+                    <p class="product-specs">Счетчик с радиомодулем</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- Product 2: KAZMETER KM-CW100 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW100. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW100" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW100</h4>
+                    <p class="product-specs">Промышленный турбинный</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- Product 3: KAZMETER KM-CW15 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW15. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW15" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW15</h4>
+                    <p class="product-specs">Универсальный квартирный</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- Product 4: PULSAR IoT-CW15 -->
+                <div class="product-card">
+                  <img
+                    src="images/Водомеры(Счетчики воды)/PULSAR IoT-CW15. Счетчик воды со встроенным (страиваемым) радиомодулем.png"
+                    alt="PULSAR IoT-CW15" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">PULSAR IoT-CW15</h4>
+                    <p class="product-specs">Умный счетчик | LoRaWAN</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- Product 5: KAZMETER 15C -->
+                <div class="product-card">
+                  <img
+                    src="images/Водомеры(Счетчики воды)/KAZMETER 15C-LRW. Счетчик воды со встроенным (страиваемым) радиомодулем.png"
+                    alt="KAZMETER 15C" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER 15C</h4>
+                    <p class="product-specs">Счетчик воды турбинный</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- Product 6: KAZMETER KM-UW15 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-UW15. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-UW15" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-UW15</h4>
+                    <p class="product-specs">Ультразвуковой счетчик</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: KAZMETER KM-CW150 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW150. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW150" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW150</h4>
+                    <p class="product-specs">Промышленный фланцевый</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: KAZMETER KM-CW25 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW25. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW25" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW25</h4>
+                    <p class="product-specs">Счетчик воды DN25</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: KAZMETER KM-CW32 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW32. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW32" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW32</h4>
+                    <p class="product-specs">Счетчик воды DN32</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: KAZMETER KM-CW40 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW40. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW40" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW40</h4>
+                    <p class="product-specs">Счетчик воды DN40</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: KAZMETER KM-CW50 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW50. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW50" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW50</h4>
+                    <p class="product-specs">Промышленный DN50</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: KAZMETER KM-CW65 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW65. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW65" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW65</h4>
+                    <p class="product-specs">Промышленный DN65</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: KAZMETER KM-CW80 -->
+                <div class="product-card">
+                  <img src="images/Водомеры(Счетчики воды)/KAZMETER KM-CW80. Счетчик воды с имульсным выходом.png"
+                    alt="KAZMETER KM-CW80" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">KAZMETER KM-CW80</h4>
+                    <p class="product-specs">Промышленный DN80</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: PULSAR IoT-UW15 -->
+                <div class="product-card">
+                  <img
+                    src="images/Водомеры(Счетчики воды)/PULSAR IoT-UW15. Счетчик воды со встроенным (страиваемым) радиомодулем.png"
+                    alt="PULSAR IoT-UW15" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">PULSAR IoT-UW15</h4>
+                    <p class="product-specs">Ультразвуковой | LoRaWAN</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: MUR 1001.5 SmartOn -->
+                <div class="product-card">
+                  <img
+                    src="images/Водомеры(Счетчики воды)/МУР 1001.5 SmartOn ЕЕ1Счетчик электрической энергии однофазный многотарифный.png"
+                    alt="MUR 1001.5" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">МУР 1001.5 SmartOn</h4>
+                    <p class="product-specs">Электросчетчик с модемом</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+                <!-- ADDED: BBT Flow Meter -->
+                <div class="product-card">
+                  <img
+                    src="images/Водомеры(Счетчики воды)/Расходомер ВВТ, с импульсным выходом, класс защиты IP68. Класс тосности С. Размеры с Ду40 по Ду200мм..png"
+                    alt="BBT Flow Meter" class="product-img" />
+                  <div class="product-info">
+                    <h4 class="product-title">Расходомер ВВТ</h4>
+                    <p class="product-specs">С импульсным выходом</p>
+                    <button class="open-quote btn btn-primary btn-sm">Цена по запросу</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <section class="advantages-trust">
+        <div class="section-container">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <span class="stat-number">12k+</span>
+              <span class="stat-label">Установки</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">45k</span>
+              <span class="stat-label">Проданные СЧЕТЧИКИ</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">25%</span>
+              <span class="stat-label">Экономия энергии</span>
+            </div>
+            <div class="stat-item">
+              <div class="stat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <span class="stat-text">Сертификат ISO 9001</span>
+            </div>
+            <div class="stat-item">
+              <div class="stat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <span class="stat-text">Сертифицированный партнер</span>
+            </div>
+            <div class="stat-item">
+              <div class="stat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M16 12l-4-4-4 4M12 16V8"></path>
+                </svg>
+              </div>
+              <span class="stat-text">Аккредитованные правительством</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="cases" class="our-projects">
+        <div class="section-container">
+          <h2 class="section-title">Наши проекты</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-image-container">
+                <img src="images/maten.jpg" alt="Maten Petroleum Project" class="project-main-image" />
+                <div class="project-logo-overlay">
+                  <span class="project-logo-text">Maten Petroleum</span>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3 class="project-title">АО «Матен петролеум»</h3>
+                <div class="project-details">
+                  <div class="project-detail-item">
+                    <span class="detail-label">Цель Работы:</span>
+                    <span class="detail-text">Создание системы диспетчеризации нагнетательных скважин и узла учета
+                      газа.</span>
+                  </div>
+                  <div class="project-detail-item">
+                    <span class="detail-label">Результат:</span>
+                    <span class="detail-text">
+                      К системе диспетчеризации было подключено 12 нагнетательных скважин и узел учета газа.
+                      Появилась возможность получения часовых, суточных и месячных архивов, а также вывод
+                      мгновенного расхода на удаленных объектах. Снижен человеческий фактор и необходимость
+                      ежедневного объезда.
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-image-container">
+                <img src="images/cnpc.jpg" alt="CNPC-AMG Project" class="project-main-image" />
+                <div class="project-logo-overlay">
+                  <span class="project-logo-text">CNPC-AMG</span>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3 class="project-title">АО «СНПС-Актобемунайгаз»</h3>
+                <div class="project-details">
+                  <div class="project-detail-item">
+                    <span class="detail-label">Цель Работы:</span>
+                    <span class="detail-text">Проведение пилотного проекта «Диспетчеризации БГРА №57а на м/р
+                      Жанажол».</span>
+                  </div>
+                  <div class="project-detail-item">
+                    <span class="detail-label">Результат:</span>
+                    <span class="detail-text">
+                      Разработана автоматическая система управления БКНС, организован удаленный сбор данных
+                      с оконечных устройств. Упрощен контроль состояния технологического оборудования с
+                      автоматической записью в архив и созданием трендов.
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="how-we-work">
+        <div class="section-container">
+          <h2 class="home-thq-section-title-elm4 section-title">Процесс</h2>
+          <div class="process-steps">
+            <div class="step-item">
+              <div class="step-icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <path d="m21 21l-4.34-4.34"></path>
+                </svg>
+                <span class="step-number">01</span>
+              </div>
+              <h4 class="step-title">Опрос</h4>
+              <p class="step-desc">
+                Аудит сайта и сбор технических требований.
+              </p>
+            </div>
+            <div class="step-item">
+              <div class="step-icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="m18 13l-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18">
+                  </path>
+                  <circle cx="11" cy="11" r="2"></circle>
+                </svg>
+                <span class="step-number">02</span>
+              </div>
+              <h4 class="step-title">Дизайн</h4>
+              <p class="step-desc">
+                Согласование инженерной и проектной документации.
+              </p>
+            </div>
+            <div class="step-item">
+              <div class="step-icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 10h3V7L6.5 3.5a6 6 0 0 1 8 8l6 6a2 2 0 0 1-3 3l-6-6a6 6 0 0 1-8-8z"></path>
+                </svg>
+                <span class="step-number">03</span>
+              </div>
+              <h4 class="step-title">Установка</h4>
+              <p class="step-desc">
+                Профессиональный монтаж и ввод системы в эксплуатацию.
+              </p>
+            </div>
+            <div class="step-item">
+              <div class="step-icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M16 12v4m0-10a2 2 0 0 1 1.414.586l4 4A2 2 0 0 1 22 12v7a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 .586-1.414l4-4A2 2 0 0 1 8 6zm0 0V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2m-6 8h20M8 12v4">
+                  </path>
+                </svg>
+                <span class="step-number">04</span>
+              </div>
+              <h4 class="step-title">Поддержка</h4>
+              <p class="step-desc">
+                Постоянное техническое обслуживание и техническая помощь.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="quote" class="get-a-quote">
+        <div class="section-container">
+          <div class="quote-card">
+            <div class="quote-info">
+              <h2 class="section-title">Готовы экономить энергию?</h2>
+              <p class="section-content">
+                Заполните форму, и наш специалист свяжется с вами и
+                предоставит индивидуальное коммерческое предложение в течение
+                24 часов.
+              </p>
+            </div>
+            <form action="/submit" method="POST" data-form-id="9484560a-78e4-4310-ab43-94b3cbc05e7a" class="quote-form">
+              <div class="form-grid">
+                <div class="form-group">
+                  <input type="text" name="company" placeholder="Название компании" required="true"
+                    id="thq_company_ycnF" data-form-field-id="thq_company_ycnF" class="form-input" />
+                </div>
+                <div class="form-group">
+                  <input type="email" name="email" placeholder="Рабочий Email" required="true" id="thq_email_sqWy"
+                    data-form-field-id="thq_email_sqWy" class="form-input" />
+                </div>
+                <div class="form-group">
+                  <select name="interest" required="true" id="thq_interest_gOWx" data-form-field-id="thq_interest_gOWx"
+                    class="form-input">
+                    <option value="true" disabled="true" selected="true">
+                      Интересующий продукт
+                    </option>
+                    <option value="water">Учет воды</option>
+                    <option value="heat">Учет тепла</option>
+                    <option value="dispatching">Системы диспетчеризации</option>
+                    <option value="other">Другие услуги</option>
+                  </select>
+                </div>
+                <button type="submit" id="thq_button_QGWz" name="button" data-form-field-id="thq_button_QGWz"
+                  class="btn btn-lg btn-accent">
+                  Получите ценовое предложение
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+      <dialog id="quoteModal">
+        <div class="modal-content">
+          <h3 class="section-subtitle">Запросить цену</h3>
+          <p>Пожалуйста, укажите свои данные для получения персонального предложения.</p>
+          <form action="/submit" method="POST" data-form-id="3eb9b7c3-0bbd-4ff1-8c16-02a2c38cd81f" class="modal-form">
+            <input type="text" placeholder="ФИО" required="true" id="thq_textinput_gQnR" name="textinput"
+              data-form-field-id="thq_textinput_gQnR" class="form-input" />
+            <input type="tel" placeholder="Номер телефона" required="true" id="thq_textinput_o54Z" name="textinput"
+              data-form-field-id="thq_textinput_o54Z" class="form-input" />
+            <button type="submit" id="thq_button_Gc7b" name="button" data-form-field-id="thq_button_Gc7b"
+              class="btn btn-primary">
+              Отправить запрос
+            </button>
+            <button type="button" id="closeModal" name="button" data-form-field-id="closeModal" class="btn btn-link">
+              Отмена
+            </button>
+          </form>
+        </div>
+      </dialog>
+      <div class="home-container5">
+        <div class="home-container6">
+          <style>
+            @keyframes float {
+
+              0%,
+              100% {
+                transform: translateY(0);
+              }
+
+              50% {
+                transform: translateY(-10px);
+              }
+            }
+
+            @keyframes fadeIn {
+              from {
+                opacity: 0;
+                transform: translateY(10px);
+              }
+
+              to {
+                opacity: 1;
+                transform: translateY(0);
+              }
+            }
+          </style>
+        </div>
+      </div>
+      <div class="home-container7">
+        <div class="home-container8">
+          <script defer="" data-name="iot-exponenta-logic">
+            document.addEventListener('DOMContentLoaded', function () {
+              (function () {
+                // Tab Switching Logic
+                const tabBtns = document.querySelectorAll(".tab-btn")
+                const tabContents = document.querySelectorAll(".tab-content")
+
+                tabBtns.forEach((btn) => {
+                  btn.addEventListener("click", () => {
+                    const tabId = btn.getAttribute("data-tab")
+
+                    // Update buttons
+                    tabBtns.forEach((b) => b.classList.remove("active"))
+                    btn.classList.add("active")
+
+                    // Update content
+                    tabContents.forEach((content) => {
+                      content.classList.remove("active")
+                      if (content.id === tabId) {
+                        content.classList.add("active")
+                      }
+                    })
+                  })
+                })
+
+                // Modal Logic
+                const modal = document.getElementById("quoteModal")
+                const openBtns = document.querySelectorAll(".open-quote")
+                const closeBtn = document.getElementById("closeModal")
+
+                openBtns.forEach((btn) => {
+                  btn.addEventListener("click", () => {
+                    modal.showModal()
+                  })
+                })
+
+                closeBtn.addEventListener("click", () => {
+                  modal.close()
+                })
+
+                // Close modal on backdrop click
+                modal.addEventListener("click", (e) => {
+                  if (e.target === modal) {
+                    modal.close()
+                  }
+                })
+
+                // Form Feedback (Visual Only)
+                const forms = document.querySelectorAll("form")
+                forms.forEach((form) => {
+                  form.addEventListener("submit", (e) => {
+                    const submitBtn = form.querySelector('button[type="submit"]')
+                    const originalText = submitBtn.innerText
+
+                    // Simple visual feedback without blocking native submission
+                    setTimeout(() => {
+                      submitBtn.innerText = "Обработка..."
+                      submitBtn.style.opacity = "0.7"
+                      submitBtn.disabled = true
+                    }, 0)
+                  })
+                })
+              })()
+            });
+          </script>
+        </div>
+      </div>
+      <footer-wrapper class="footer-wrapper">
+        <!--Footer component-->
+        <div class="footer-container1">
+          <footer id="footer" class="footer-root">
+            <div class="footer-main-container">
+              <div class="footer-grid-layout">
+                <div class="footer-column footer-brand-col">
+                  <div class="footer-logo-wrap">
+                    <div class="footer-brand-container">
+                      <img src="images/expLogoName.png" alt="IoT-Exponenta Logo" class="footer-logo-img" />
+                      <span class="footer-brand-name">IoT-Exponenta</span>
+                    </div>
+                    <p class="footer-tagline">
+                      Передовые решения в области энергосбережения и учета
+                      энергии для более разумного будущего в Казахстане.
+                    </p>
+                  </div>
+                  <div class="footer-thq-footer-contact-list-elm footer-contact-list">
+                    <div class="footer-contact-item">
+                      <div class="footer-icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                          <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                            stroke-width="2">
+                            <path
+                              d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                            </path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                          </g>
+                        </svg>
+                      </div>
+                      <span class="footer-contact-text">
+                        Кулымбетова 32а, г.Алматы, Казахстан
+                      </span>
+                    </div>
+                    <div class="footer-contact-item">
+                      <div class="footer-icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                          <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                            stroke-width="2"
+                            d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384">
+                          </path>
+                        </svg>
+                      </div>
+                      <a href="tel:+77073134050">
+                        <div class="footer-contact-link">
+                          <span>+7 (707) 313-40-50</span>
+                        </div>
+                      </a>
+                    </div>
+                    <div class="footer-contact-item">
+                      <div class="footer-thq-footer-icon-box-elm4 footer-icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                          <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                            stroke-width="2">
+                            <path d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                          </g>
+                        </svg>
+                      </div>
+                      <a href="mailto:info@iot-exponenta.kz?subject=">
+                        <div class="footer-contact-link">
+                          <span>info@iot-exponenta.kz</span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div class="footer-column footer-nav-col">
+                  <h3 class="footer-heading">Услуги</h3>
+                  <nav class="footer-nav-list">
+                    <a href="#">
+                      <div class="footer-nav-link">
+                        <span>Проектирование и инжиниринг</span>
+                      </div>
+                    </a>
+                    <a href="#">
+                      <div class="footer-nav-link">
+                        <span>Услуги по монтажу</span>
+                      </div>
+                    </a>
+                    <a href="#">
+                      <div class="footer-nav-link">
+                        <span>Диспетчеризация системы</span>
+                      </div>
+                    </a>
+                    <a href="#">
+                      <div class="footer-nav-link">
+                        <span>Продажи и техническая поддержка</span>
+                      </div>
+                    </a>
+                    <a href="#">
+                      <div class="footer-nav-link">
+                        <span>Решения для "умного города"</span>
+                      </div>
+                    </a>
+                  </nav>
+                </div>
+                <div class="footer-column footer-map-col">
+                  <h3 class="footer-heading">Наше местоположение</h3>
+                  <div class="footer-map-container">
+                    <img
+                      src="https://images.pexels.com/photos/31594080/pexels-photo-31594080.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=200"
+                      alt="Almaty City Map Location" class="footer-map-img" />
+                    <div class="footer-map-overlay">
+                      <a href="https://maps.google.com" target="_blank" rel="noreferrer noopener">
+                        <div target="_blank" class="btn btn-sm btn-accent">
+                          <span>Открыть карту</span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="footer-social-row">
+                    <a href="https://wa.me/77073134050" target="_blank" rel="noopener noreferrer">
+                      <div aria-label="WhatsApp" class="footer-social-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                          <path fill="currentColor"
+                            d="M19.05 4.91A9.816 9.816 0 0 0 12.04 2c-5.46 0-9.91 4.45-9.91 9.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91c0-2.65-1.03-5.14-2.9-7.01zm-7.01 15.24c-1.48 0-2.93-.4-4.2-1.15l-.3-.18l-3.12.82l.83-3.04l-.2-.31a8.191 8.191 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24c2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81c-.23-.08-.39-.12-.56.12c-.17.25-.64.81-.78.97c-.14.17-.29.19-.54.06c-.25-.12-1.05-.39-1.99-1.23c-.74-.66-1.23-1.47-1.38-1.72c-.14-.25-.02-.38.11-.51c.11-.11.25-.29.37-.43s.17-.25.25-.41c.08-.17.04-.31-.02-.43s-.56-1.35-.77-1.84c-.2-.48-.4-.42-.56-.43c-.14 0-.31-.01-.47-.01c-.17 0-.43.06-.66.31c-.22.25-.85.83-.85 2.02c0 1.19.87 2.33.99 2.49c.12.17 1.71 2.61 4.14 3.66c.58.25 1.03.4 1.38.51c.58.18 1.11.16 1.53.1c.46-.07 1.47-.6 1.67-1.18c.21-.58.21-1.07.14-1.18c-.07-.1-.23-.22-.48-.35z" />
+                        </svg>
+                      </div>
+                    </a>
+                    <a href="https://www.linkedin.com/company/iot-exponenta?trk=public_profile_topcard-current-company"
+                      target="_blank" rel="noopener noreferrer">
+                      <div aria-label="LinkedIn" class="footer-social-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                          <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                            stroke-width="2">
+                            <path
+                              d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2a2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6M2 9h4v12H2z">
+                            </path>
+                            <circle cx="4" cy="4" r="2"></circle>
+                          </g>
+                        </svg>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="footer-bottom-bar">
+                <div class="footer-bottom-content">
+                  <p class="footer-copyright">
+                    &amp;copy; 2024 IoT-Exponenta. All rights reserved.
+                  </p>
+                  <div class="footer-legal-links">
+                    <a href="#">
+                      <div class="footer-legal-link">
+                        <span>Политика конфиденциальности</span>
+                      </div>
+                    </a>
+                    <a href="#">
+                      <div class="footer-legal-link">
+                        <span>Условия использования</span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </footer>
+          <div class="footer-container2">
+            <div class="footer-container3">
+              <style>
+                @media (prefers-reduced-motion: reduce) {
+                  .footer-nav-link:hover {
+                    transform: none;
+                  }
+
+                  .footer-social-btn:hover {
+                    transform: none;
+                  }
+                }
+              </style>
+            </div>
+          </div>
+          <div class="footer-container4">
+            <div class="footer-container5">
+              <script defer="" data-name="footer-interactivity">
+                document.addEventListener('DOMContentLoaded', function () {
+                  (function () {
+                    const footerSocials = document.querySelectorAll(".footer-social-btn")
+
+                    footerSocials.forEach((btn) => {
+                      btn.addEventListener("mouseenter", () => {
+                        btn.style.boxShadow = "0 10px 15px -3px rgba(58, 160, 255, 0.3)"
+                      })
+
+                      btn.addEventListener("mouseleave", () => {
+                        btn.style.boxShadow = "none"
+                      })
+                    })
+
+                    const footerNavLinks = document.querySelectorAll(".footer-nav-link")
+                    footerNavLinks.forEach((link) => {
+                      link.addEventListener("click", (e) => {
+                        const href = link.getAttribute("href")
+                        if (href === "#") {
+                          e.preventDefault()
+                        }
+                      })
+                    })
+                  })()
+                });
+              </script>
+            </div>
+          </div>
+        </div>
+      </footer-wrapper>
+
+    </div>
+    <link rel="canonical" href="https://slow-french-eel-i1cmw4.teleporthq.app/" />
+  </div>
+</body>
+
+</html>
